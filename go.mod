@@ -1,3 +1,3 @@
-module github.com/NostalgicWinters/todo-api-go
+module github.com/NostalgicWinters/todoList--GOLang
 
 go 1.27.3
