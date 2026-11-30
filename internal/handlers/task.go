@@ -2,9 +2,10 @@ package handlers
 
 import (
 	"encoding/json"
-	"https://github.com/NostalgicWinters/todoList--GOLang/internal/database"
 	"net/http"
 	"strconv"
+
+	"github.com/NostalgicWinters/todoList--GOLang/internal/database"
 )
 
 func writeJSON(w http.ResponseWriter, status int, data any) {
