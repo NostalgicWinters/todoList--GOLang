@@ -3,7 +3,7 @@ package database
 import (
 	"sync"
 
-	"github.com/NostalgicWinters/todo-api-go/internal/models"
+	"github.com/NostalgicWinters/todoList--GOLang/internal/models"
 )
 
 var (
